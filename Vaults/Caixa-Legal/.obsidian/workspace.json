@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 - Main Notes/Limpeza de arquivos não-versionados.md",
+                "file": "4 - Main Notes/Ruff Importing a library in the middle of a .ipynb file.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Limpeza de arquivos não-versionados"
+              "title": "Ruff Importing a library in the middle of a .ipynb file"
             }
           }
         ]
@@ -65,7 +65,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "git",
+                "query": "kernel",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -193,8 +193,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d570e2807af9b52b",
+  "active": "82b62083d30485b5",
   "lastOpenFiles": [
+    "4 - Main Notes/Limpeza de arquivos não-versionados.md",
     "4 - Main Notes/Git Topics.md",
     "4 - Main Notes/Git Como desfazer mudanças em um file.md",
     "6 - Tags/Git.md",
@@ -226,7 +227,6 @@
     "4 - Main Notes/Chaves - Mysql.md",
     "4 - Main Notes/Apply().md",
     "4 - Main Notes/Ruff Importing a library in the middle of a .ipynb file.md",
-    "4 - Main Notes/Linux Structure.md",
     "2 - Images Content/Pasted image 20260915194320.png",
     "7 - Books",
     "2 - Images Content/Pasted image 20260728084141.png",
