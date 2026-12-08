@@ -4,7 +4,7 @@ Tags:[[6 - Tags/ISLP]], [[Statistics]], [[Linear Regression]]
 
 # Ommited Variable Bias
 
-Existe um grande problema quando queremos fazer uma prediction com vários predictors e fazer uma regressão linear pra cada predictor. O nome disso é ommited variable bias e fala sobre a correlação entre os predictors. Para entender melhor, acho que é válido usar um exemplo:
+Existe um grande problema que ocorre quando precisamos fazer uma Regressão Linear que comportará vários `predictors`. O nome disso é `ommited variable bias`. Esse problema nos apresenta a ideia de **correlação** entre os `predictors` e seus prós e contras. Para entender melhor, acho que é válido utilizar de um exemplo:
 
 Digamos que estamos querendo prever a **chance de ocorrer um ataque de tubarão** e dentre os predictors que usamos tem um chamado **Venda de Sorvetes**. À primeira vista é sabido que a venda de sorvetes não influencia no **número de tubarões** ou na **ocorrência de ataques**, mas quando fazemos uma regressão linear descobrimos que existe uma forte relação entre **Venda de Sorvetes** e **Ataques de Tubarões**. Essa descoberta veio por meio do [[F-statistics]] que deu o valor **800**. E agora, o que fazer?
 

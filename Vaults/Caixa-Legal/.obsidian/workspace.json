@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 - Main Notes/Ruff Importing a library in the middle of a .ipynb file.md",
-                "mode": "preview",
+                "file": "4 - Main Notes/Ommited Variable Bias.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Ruff Importing a library in the middle of a .ipynb file"
+              "title": "Ommited Variable Bias"
             }
           }
         ]
@@ -65,7 +65,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "kernel",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -86,8 +86,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -193,8 +192,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "82b62083d30485b5",
+  "active": "d570e2807af9b52b",
   "lastOpenFiles": [
+    "4 - Main Notes/Funções Trigonométricas.md",
+    "4 - Main Notes/Ruff Importing a library in the middle of a .ipynb file.md",
     "4 - Main Notes/Limpeza de arquivos não-versionados.md",
     "4 - Main Notes/Git Topics.md",
     "4 - Main Notes/Git Como desfazer mudanças em um file.md",
@@ -225,8 +226,6 @@
     "2 - Images Content/Pasted image 20261119142152.png",
     "2 - Images Content/Pasted image 20261119142143.png",
     "4 - Main Notes/Chaves - Mysql.md",
-    "4 - Main Notes/Apply().md",
-    "4 - Main Notes/Ruff Importing a library in the middle of a .ipynb file.md",
     "2 - Images Content/Pasted image 20260915194320.png",
     "7 - Books",
     "2 - Images Content/Pasted image 20260728084141.png",
