@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 - Main Notes/Ommited Variable Bias.md",
+                "file": "4 - Main Notes/Technical Writing One - Google.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Ommited Variable Bias"
+              "title": "Technical Writing One - Google"
             }
           }
         ]
@@ -65,7 +65,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "technica",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -86,7 +86,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -194,6 +195,10 @@
   },
   "active": "d570e2807af9b52b",
   "lastOpenFiles": [
+    "4 - Main Notes/Estrutura Função Quadrática(Segundo Grau).md",
+    "4 - Main Notes/Technical Writing One - Google.md",
+    "4 - Main Notes/Dados e informação.md",
+    "4 - Main Notes/Ommited Variable Bias.md",
     "4 - Main Notes/Funções Trigonométricas.md",
     "4 - Main Notes/Ruff Importing a library in the middle of a .ipynb file.md",
     "4 - Main Notes/Limpeza de arquivos não-versionados.md",
@@ -218,14 +223,10 @@
     "4 - Main Notes/Zip().md",
     "4 - Main Notes/Median.md",
     "4 - Main Notes/ML Zoomcamp 1 Intro - ML vs Rules.md",
-    "4 - Main Notes/ML Zoomcamp 1 Intro - Supervised Machine Learning.md",
-    "4 - Main Notes/ML Zoomcamp 1 Intro - What is ML.md",
-    "4 - Main Notes/Python Special Methods.md",
     "2 - Images Content/Pasted image 20261119142243.png",
     "2 - Images Content/Pasted image 20261119142242.png",
     "2 - Images Content/Pasted image 20261119142152.png",
     "2 - Images Content/Pasted image 20261119142143.png",
-    "4 - Main Notes/Chaves - Mysql.md",
     "2 - Images Content/Pasted image 20260915194320.png",
     "7 - Books",
     "2 - Images Content/Pasted image 20260728084141.png",

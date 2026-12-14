@@ -8,7 +8,8 @@
   "baseFontSizeAction": true,
   "nativeMenus": false,
   "enabledCssSnippets": [
-    "theme-override"
+    "theme-override",
+    "sem-linha-h2"
   ],
   "showViewHeader": true,
   "showRibbon": true

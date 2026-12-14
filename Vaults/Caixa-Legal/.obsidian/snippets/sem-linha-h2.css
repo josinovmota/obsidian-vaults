@@ -1,0 +1,6 @@
+.markdown-preview-view h2,
+.markdown-rendered h2,
+.HyperMD-header.HyperMD-header-2.cm-line {
+  border-bottom: none !important;
+  padding-bottom: 0 !important;
+}
